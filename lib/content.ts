@@ -200,13 +200,13 @@ export const contact = {
   addressLabel: "Address",
   /** Shown on the page, one line each. */
   address: [
-    "Shop No. 33, Senior Complex, S. No. 389",
+    "33, Senior Complex, S. No. 389",
     "Opp. Beral Market, Danilimda",
     "Ahmedabad, Gujarat 380028, India",
   ],
   /** Same address in parts, for search engines (structured data). */
   addressParts: {
-    street: "Shop No. 33, Senior Complex, S. No. 389, Opp. Beral Market",
+    street: "33, Senior Complex, S. No. 389, Opp. Beral Market",
     locality: "Danilimda, Ahmedabad",
     region: "Gujarat",
     postalCode: "380028",

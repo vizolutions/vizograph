@@ -75,17 +75,6 @@ export function ContactDetails() {
               ))}
             </address>
           </div>
-          <Button
-            href={mapsUrl}
-            variant="glass"
-            size="pill"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="self-start ring-1 ring-ink/10"
-          >
-            Open in Google Maps
-            <ArrowChip />
-          </Button>
         </div>
       </div>
     </Section>
